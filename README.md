@@ -15,10 +15,18 @@ Materials from earlier semesters are kept in the [Past Semesters Archive](#past-
 
 ## Introduction
 
-Data is being generated at an unprecedented scale, now measured in zettabytes. The total amount of data produced
-before 2010 is estimated at less than 0.1 zettabyte, a small fraction of what is now generated in a single year. As
-this data keeps growing in both volume and velocity, the ability to systematically extract useful knowledge from it
-has become critically important.
+Data is being generated at an unprecedented scale, now measured in zettabytes (one zettabyte is about a billion
+terabytes). The world created about 2 zettabytes of data in 2010 and about 123 in 2023, and forecasts point to nearly
+400 a year by 2028, driven by social media, IoT sensors, and now generative AI. As data keeps growing in both volume
+and velocity, the ability to systematically extract useful knowledge from it has become critically important.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/data-growth-dark.svg">
+    <img src="assets/data-growth-light.svg" width="720"
+         alt="Bar chart of data created worldwide each year: 2 zettabytes in 2010, 64 in 2020, 123 in 2023, and a forecast of 394 in 2028 (Statista, 2024).">
+  </picture>
+</p>
 
 Data science has emerged as the discipline that asks how best to analyze, interpret, and use large-scale data. This
 course introduces the computational methods behind knowledge discovery and data mining, with an emphasis on practical,
@@ -26,6 +34,16 @@ data-driven problem solving. Students work through the full process, from raw da
 data science, data preparation and visualization, supervised and unsupervised learning, model evaluation, and clear
 communication of results. Examples and projects draw on real-world data from health, bioinformatics, business, and
 other domains.
+
+```mermaid
+flowchart LR
+    A[("Raw data")] --> B["Data preparation<br/>cleaning, scaling, encoding"]
+    B --> C["Exploratory analysis<br/>statistics, visualization"]
+    C --> D["Modeling<br/>supervised & unsupervised"]
+    D --> E["Evaluation<br/>validation, metrics"]
+    E --> F(["Knowledge &<br/>actionable insight"])
+    E -. iterate .-> B
+```
 
 ---
 
@@ -92,6 +110,19 @@ Upon completion of this course, students will be able to:
 ---
 
 ## Tentative Course Schedule
+
+The course moves through six phases (weeks as taught in Fall 2026):
+
+```mermaid
+flowchart LR
+    P1["<b>Foundations</b><br/>Weeks 1–2<br/>Python, data types,<br/>statistics"]
+    P2["<b>Data preparation & EDA</b><br/>Weeks 3–5<br/>EDA, scaling, distances,<br/>encoding, dimensionality"]
+    P3["<b>Supervised learning</b><br/>Weeks 6–10<br/>k-NN, regression, trees,<br/>ensembles, evaluation"]
+    P4["<b>Unsupervised learning</b><br/>Week 11<br/>clustering, PCA"]
+    P5["<b>Sequence data &<br/>neural networks</b><br/>Weeks 12–14"]
+    P6["<b>Projects & final exam</b><br/>Weeks 15–16"]
+    P1 --> P2 --> P3 --> P4 --> P5 --> P6
+```
 
 > **Note:** This schedule is tentative and subject to change. The topics actually covered each week are listed under
 > [Weekly Updates](#weekly-updates-fall-2026).

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Volume of data created, captured, copied, and consumed worldwide, 2010-2028</title>
+<desc id="d">Bar chart in zettabytes. 2 ZB in 2010, 64 ZB in 2020, 123 ZB in 2023; forecast 394 ZB in 2028. Source: Statista, 2024.</desc>
+<rect width="760" height="360" rx="8" fill="#ffffff"/>
+<text x="56" y="26" font-size="16" font-weight="600" fill="#191919">Data created worldwide each year (zettabytes)</text>
+<rect x="56" y="38" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="74" y="48" font-size="12" fill="#666666">Actual</text>
+<rect x="146" y="38" width="12" height="12" rx="2" fill="#84b9f3"/>
+<text x="164" y="48" font-size="12" fill="#666666">Forecast</text>
+<line x1="56" x2="740" y1="316.0" y2="316.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="48" y="320.0" font-size="11" text-anchor="end" fill="#666666">0</text>
+<line x1="56" x2="740" y1="253.0" y2="253.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="48" y="257.0" font-size="11" text-anchor="end" fill="#666666">100</text>
+<line x1="56" x2="740" y1="190.0" y2="190.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="48" y="194.0" font-size="11" text-anchor="end" fill="#666666">200</text>
+<line x1="56" x2="740" y1="127.0" y2="127.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="48" y="131.0" font-size="11" text-anchor="end" fill="#666666">300</text>
+<line x1="56" x2="740" y1="64.0" y2="64.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="48" y="68.0" font-size="11" text-anchor="end" fill="#666666">400</text>
+<path d="M59.0,316.0 V315.4 Q59.0,314.7 59.6,314.7 H88.4 Q89.0,314.7 89.0,315.4 V316.0 Z" fill="#257de0"><title>2010: 2 ZB</title></path>
+<text x="74.0" y="308.7" font-size="11" font-weight="600" text-anchor="middle" fill="#191919">2</text>
+<text x="74.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2010</text>
+<path d="M95.0,316.0 V314.4 Q95.0,312.9 96.6,312.9 H123.4 Q125.0,312.9 125.0,314.4 V316.0 Z" fill="#257de0"><title>2011: 5 ZB</title></path>
+<path d="M131.0,316.0 V314.0 Q131.0,311.9 133.0,311.9 H159.0 Q161.0,311.9 161.0,314.0 V316.0 Z" fill="#257de0"><title>2012: 6.5 ZB</title></path>
+<text x="146.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2012</text>
+<path d="M167.0,316.0 V313.2 Q167.0,310.3 169.8,310.3 H194.2 Q197.0,310.3 197.0,313.2 V316.0 Z" fill="#257de0"><title>2013: 9 ZB</title></path>
+<path d="M203.0,316.0 V312.1 Q203.0,308.1 206.9,308.1 H229.1 Q233.0,308.1 233.0,312.1 V316.0 Z" fill="#257de0"><title>2014: 12.5 ZB</title></path>
+<text x="218.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2014</text>
+<path d="M239.0,316.0 V310.2 Q239.0,306.2 243.0,306.2 H265.0 Q269.0,306.2 269.0,310.2 V316.0 Z" fill="#257de0"><title>2015: 15.5 ZB</title></path>
+<path d="M275.0,316.0 V308.7 Q275.0,304.7 279.0,304.7 H301.0 Q305.0,304.7 305.0,308.7 V316.0 Z" fill="#257de0"><title>2016: 18 ZB</title></path>
+<text x="290.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2016</text>
+<path d="M311.0,316.0 V303.6 Q311.0,299.6 315.0,299.6 H337.0 Q341.0,299.6 341.0,303.6 V316.0 Z" fill="#257de0"><title>2017: 26 ZB</title></path>
+<path d="M347.0,316.0 V299.2 Q347.0,295.2 351.0,295.2 H373.0 Q377.0,295.2 377.0,299.2 V316.0 Z" fill="#257de0"><title>2018: 33 ZB</title></path>
+<text x="362.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2018</text>
+<path d="M383.0,316.0 V294.2 Q383.0,290.2 387.0,290.2 H409.0 Q413.0,290.2 413.0,294.2 V316.0 Z" fill="#257de0"><title>2019: 41 ZB</title></path>
+<path d="M419.0,316.0 V279.7 Q419.0,275.7 423.0,275.7 H445.0 Q449.0,275.7 449.0,279.7 V316.0 Z" fill="#257de0"><title>2020: 64 ZB</title></path>
+<text x="434.0" y="269.7" font-size="11" font-weight="600" text-anchor="middle" fill="#191919">64</text>
+<text x="434.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2020</text>
+<path d="M455.0,316.0 V267.1 Q455.0,263.1 459.0,263.1 H481.0 Q485.0,263.1 485.0,267.1 V316.0 Z" fill="#257de0"><title>2021: 84 ZB</title></path>
+<path d="M491.0,316.0 V256.4 Q491.0,252.4 495.0,252.4 H517.0 Q521.0,252.4 521.0,256.4 V316.0 Z" fill="#257de0"><title>2022: 101 ZB</title></path>
+<text x="506.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2022</text>
+<path d="M527.0,316.0 V242.5 Q527.0,238.5 531.0,238.5 H553.0 Q557.0,238.5 557.0,242.5 V316.0 Z" fill="#257de0"><title>2023: 123 ZB</title></path>
+<text x="542.0" y="232.5" font-size="11" font-weight="600" text-anchor="middle" fill="#191919">123</text>
+<path d="M563.0,316.0 V226.1 Q563.0,222.1 567.0,222.1 H589.0 Q593.0,222.1 593.0,226.1 V316.0 Z" fill="#84b9f3"><title>2024: 149 ZB (forecast)</title></path>
+<text x="578.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2024</text>
+<path d="M599.0,316.0 V205.3 Q599.0,201.3 603.0,201.3 H625.0 Q629.0,201.3 629.0,205.3 V316.0 Z" fill="#84b9f3"><title>2025: 182 ZB (forecast)</title></path>
+<path d="M635.0,316.0 V180.8 Q635.0,176.8 639.0,176.8 H661.0 Q665.0,176.8 665.0,180.8 V316.0 Z" fill="#84b9f3"><title>2026: 221 ZB (forecast)</title></path>
+<text x="650.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2026</text>
+<path d="M671.0,316.0 V136.7 Q671.0,132.7 675.0,132.7 H697.0 Q701.0,132.7 701.0,136.7 V316.0 Z" fill="#84b9f3"><title>2027: 291 ZB (forecast)</title></path>
+<path d="M707.0,316.0 V71.8 Q707.0,67.8 711.0,67.8 H733.0 Q737.0,67.8 737.0,71.8 V316.0 Z" fill="#84b9f3"><title>2028: 394 ZB (forecast)</title></path>
+<text x="722.0" y="61.8" font-size="11" font-weight="600" text-anchor="middle" fill="#191919">394</text>
+<text x="722.0" y="332.0" font-size="11" text-anchor="middle" fill="#666666">2028</text>
+<text x="740" y="352" font-size="10" text-anchor="end" fill="#666666">Source: Statista (2024). 1 zettabyte is about 1 billion terabytes.</text>
+</svg>

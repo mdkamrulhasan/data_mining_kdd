@@ -287,7 +287,7 @@ and associated dataset(s) in a domain of expertise or interest (e.g., health, bi
 from data preparation to actionable insight, and delivers a final presentation and project documentation. All members
 must describe their individual and collective contributions.
 
-- [Project guidelines](doc/CIS-635_Project-Guidelines.pdf)
+- [Project guidelines](doc/CIS-635_Project-Guidelines.pdf); slides: [3.2.2 Project Guidelines](presentation/F26/3.2.2_project_guidelines.pdf)
 - Project groups: [Section 01](doc/CIS_635_01_Project_Grouping_Organized.pdf) ·
   [Section 02](doc/CIS_635_02_Project_Grouping_Organized.pdf) ·
   [Section 01 check-in presentation schedule](doc/CIS_635_01_Project_Grouping_Organized-checkin-presentation.docx.pdf)
@@ -295,6 +295,8 @@ must describe their individual and collective contributions.
 - Templates: [project document (.docx)](doc/CIS-635-project-document-template-v2.docx) ·
   [project presentation (.pptx)](doc/CIS-635-project-presentation-template-v2.pptx)
 - Datasets contributed for projects: [`data-student-projects/`](data-student-projects/)
+- Assignment 1 overview slides: [3.2.1 Assignment 1](presentation/F26/3.2.1_assignment1.pdf) (the assignment itself:
+  [Assignment 1 – EDA](doc/eval/Assignment1_EDA.pdf))
 
 ---
 

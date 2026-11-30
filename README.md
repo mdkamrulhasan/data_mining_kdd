@@ -13,6 +13,22 @@ Materials from earlier semesters are kept in the [Past Semesters Archive](#past-
 
 ---
 
+## Introduction
+
+Data is being generated at an unprecedented scale, now measured in zettabytes. The total amount of data produced
+before 2010 is estimated at less than 0.1 zettabyte, a small fraction of what is now generated in a single year. As
+this data keeps growing in both volume and velocity, the ability to systematically extract useful knowledge from it
+has become critically important.
+
+Data science has emerged as the discipline that asks how best to analyze, interpret, and use large-scale data. This
+course introduces the computational methods behind knowledge discovery and data mining, with an emphasis on practical,
+data-driven problem solving. Students work through the full process, from raw data to actionable insight: Python for
+data science, data preparation and visualization, supervised and unsupervised learning, model evaluation, and clear
+communication of results. Examples and projects draw on real-world data from health, bioinformatics, business, and
+other domains.
+
+---
+
 ## Quick Links
 
 - [Syllabus (Fall 2026)](doc/CIS-635_Syllabus-Fall-2026.pdf) · [Schedule (Fall 2026)](doc/CIS-635_Schedule-Fall-2026.pdf)
